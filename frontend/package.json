@@ -17,6 +17,7 @@
     "vite-plugin-pwa": "^2.0.0"
   },
   "dependencies": {
+    "@vercel/blob": "^3.0.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   }
