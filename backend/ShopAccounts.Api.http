@@ -1,0 +1,11 @@
+@ShopAccounts.Api_HostAddress = http://localhost:5034
+
+GET {{ShopAccounts.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{ShopAccounts.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

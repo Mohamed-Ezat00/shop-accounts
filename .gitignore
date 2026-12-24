@@ -1,0 +1,17 @@
+# .NET
+backend/bin/
+backend/obj/
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# IDE / OS
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
