@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: shop-accounts-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/sync/health
+    envVars:
+      - key: ConnectionStrings__DefaultConnection
+        value: Data Source=/tmp/shop_accounts.db
